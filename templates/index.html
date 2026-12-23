@@ -1,0 +1,56 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duppalapudi Kaveri - Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f7fb; color: #222; }
+    header { background: #2c3e8f; color: white; text-align: center; padding: 40px 15px; }
+    header h1 { font-size: 30px; }
+    header p { margin-top: 8px; }
+    section { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+    h2 { color: #2c3e8f; margin-bottom: 10px; }
+    .skills span { display: inline-block; background: #2c3e8f; color: white; padding: 6px 14px; border-radius: 20px; margin: 4px; }
+    .card { background: white; border-radius: 12px; padding: 15px; margin-bottom: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+    .card a { color: #2c3e8f; font-weight: bold; }
+    footer { text-align: center; padding: 20px; color: #666; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Duppalapudi Kaveri</h1>
+    <p>BSc Microbiology | Computer Science Minor | Visakhapatnam, India</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I am a BSc student with Microbiology as my major and Computer Science as my minor. I completed a Google AI-ML short-term internship and I enjoy building small web projects.</p>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    {% for s in skills %}
+      <span>{{ s }}</span>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    {% for p in projects %}
+      <div class="card">
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.desc }}</p>
+        <a href="{{ p.link }}" target="_blank">View project</a>
+      </div>
+    {% endfor %}
+  </section>
+
+  <footer>
+    <p>Contact: duppalapudikaveri163-alt on GitHub</p>
+  </footer>
+
+</body>
+</html>
